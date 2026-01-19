@@ -1,0 +1,18 @@
+Total failed: 5
+
+File: zxart-202601/fatalsnipe/-D3m0Mu-.-.pt2
+Size: 1 bytes
+  -> Likely corrupted or placeholder (file too small)
+
+File: zxart-202601/pt3/lampovy?_ninja/2019/el-tango-de-la-muerte-CAFe-2019-8-.pt3
+Size: 5210 bytes
+
+File: zxart-202601/pt3/lampovy?_ninja/2020/r941t-9-dhx-DiHalt-Lite-2020-5-.pt3
+Size: 2638 bytes
+
+File: zxart-202601/pt3/lampovy?_ninja/2022/DO-NOT-OPEN-THAT-FOKIN-DOOR-DiHalt-2022-5-.pt3
+Size: 6538 bytes
+
+File: zxart-202601/turbosound/lampovy?_ninja/2025/Cantinue-Multimatograf-2025-6-.pt3
+Size: 11055 bytes
+

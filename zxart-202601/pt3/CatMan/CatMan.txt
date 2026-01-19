@@ -1,0 +1,7 @@
+Nickname: CatMan
+Name: Rafał Kuś
+
+City: Łódź
+Country: Poland
+Profile URL: https://zxart.ee/eng/authors/c/catman/
+

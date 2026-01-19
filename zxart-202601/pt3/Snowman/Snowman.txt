@@ -1,0 +1,7 @@
+Nickname: Snowman
+Name: Pavel Ponkratov
+
+City: Chelyabinsk
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/s/snowman/
+

@@ -1,0 +1,3 @@
+CMakeFiles/test_vgm_simple.dir/d/working/vscode-projects/modizer-libs/libzxtune/libzxtune/src/core/text/core.cpp.o: \
+ D:/working/vscode-projects/modizer-libs/libzxtune/libzxtune/src/core/text/core.cpp \
+ D:/working/vscode-projects/modizer-libs/libzxtune/libzxtune/include/char_type.h

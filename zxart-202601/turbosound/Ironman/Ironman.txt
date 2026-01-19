@@ -1,0 +1,7 @@
+Nickname: Ironman
+Name: Anton Shumakov
+
+City: Chelyabinsk
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/i/ironman/
+

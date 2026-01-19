@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/d/working/vscode-projects/modizer-libs/libzxtune/win32_player/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

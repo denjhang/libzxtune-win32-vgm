@@ -1,0 +1,7 @@
+Nickname: Davos
+Name: Dmitriy Okatov
+
+City: Cherepovets
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/d/davos/
+

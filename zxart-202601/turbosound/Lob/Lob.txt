@@ -1,0 +1,7 @@
+Nickname: Lob
+Name: Dmitriy Lobov
+
+City: Voronezh
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/l/lob/
+

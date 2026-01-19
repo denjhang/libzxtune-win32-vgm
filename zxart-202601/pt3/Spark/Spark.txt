@@ -1,0 +1,7 @@
+Nickname: Spark
+Name: Aleksandr Sevostyanov
+
+City: Penza
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/s/spark/
+

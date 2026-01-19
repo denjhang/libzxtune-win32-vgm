@@ -1,0 +1,99 @@
+cmake_minimum_required(VERSION 3.16)
+project(ZXTuneWin32Player)
+
+# 设置C++标准
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# 设置编译器选项
+if(MSVC)
+    add_compile_options(/W3 /utf-8)
+    add_definitions(-D_CRT_SECURE_NO_WARNINGS)
+    add_definitions(-DWIN32_LEAN_AND_MEAN)
+    # 禁用特定警告
+    add_compile_options(/wd4996 /wd4267 /wd4244 /wd4101 /wd4102 /wd4800)
+else()
+    add_compile_options(-Wall -Wextra -Wno-unused-parameter -Wno-unused-variable -Wno-deprecated-declarations)
+endif()
+
+# 设置包含目录
+include_directories(
+    ${CMAKE_CURRENT_SOURCE_DIR}
+    ${CMAKE_CURRENT_SOURCE_DIR}/../libzxtune/src
+    ${CMAKE_CURRENT_SOURCE_DIR}/../libzxtune/include
+    ${CMAKE_CURRENT_SOURCE_DIR}/../libzxtune/boost
+    ${CMAKE_CURRENT_SOURCE_DIR}/../libzxtune/emscripten
+)
+
+# 查找ZXTune核心源文件
+file(GLOB_RECURSE ZXTUNE_CORE_SOURCES
+    "../libzxtune/src/binary/*.cpp"
+    "../libzxtune/src/core/*.cpp"
+    "../libzxtune/src/devices/*.cpp"
+    "../libzxtune/src/formats/*.cpp"
+    "../libzxtune/src/io/*.cpp"
+    "../libzxtune/src/l10n/*.cpp"
+    "../libzxtune/src/math/*.cpp"
+    "../libzxtune/src/parameters/*.cpp"
+    "../libzxtune/src/platform/*.cpp"
+    "../libzxtune/src/resource/*.cpp"
+    "../libzxtune/src/sound/*.cpp"
+    "../libzxtune/src/strings/*.cpp"
+    "../libzxtune/src/time/*.cpp"
+)
+
+# 添加emscripten源文件
+set(EMSCRIPTEN_SOURCES
+    "../libzxtune/emscripten/Spectre.cpp"
+    "../libzxtune/emscripten/register_plugins.cpp"
+)
+
+# 排除不需要的文件
+list(FILTER ZXTUNE_CORE_SOURCES EXCLUDE REGEX ".*test.*")
+list(FILTER ZXTUNE_CORE_SOURCES EXCLUDE REGEX ".*benchmark.*")
+list(FILTER ZXTUNE_CORE_SOURCES EXCLUDE REGEX ".*tools.*")
+list(FILTER ZXTUNE_CORE_SOURCES EXCLUDE REGEX ".*apps.*")
+
+# 添加我们的源文件
+set(PLAYER_SOURCES
+    main_simple.cpp
+)
+
+# 创建可执行文件
+add_executable(zxtune_player ${PLAYER_SOURCES} ${ZXTUNE_CORE_SOURCES} ${EMSCRIPTEN_SOURCES})
+
+# 链接库
+if(WIN32)
+    target_link_libraries(zxtune_player
+        winmm
+        ole32
+        oleaut32
+        uuid
+        advapi32
+        shell32
+        user32
+        kernel32
+    )
+endif()
+
+# 设置输出目录
+set_target_properties(zxtune_player PROPERTIES
+    RUNTIME_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/bin
+)
+
+# 添加预处理器定义
+target_compile_definitions(zxtune_player PRIVATE
+    UNICODE
+    _UNICODE
+    BOOST_ALL_NO_LIB
+    BOOST_SYSTEM_NO_DEPRECATED
+    BOOST_NO_AUTO_PTR
+    _SILENCE_CXX17_AUTO_PTR_DEPRECATION_WARNING
+)
+
+# 如果是Debug模式，添加调试信息
+if(CMAKE_BUILD_TYPE STREQUAL "Debug")
+    target_compile_definitions(zxtune_player PRIVATE _DEBUG)
+else()
+    target_compile_definitions(zxtune_player PRIVATE NDEBUG)
+endif()

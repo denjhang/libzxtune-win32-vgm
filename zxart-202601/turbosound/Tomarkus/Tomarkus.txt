@@ -1,0 +1,7 @@
+Nickname: Tomarkus
+Name: Tomasz Janiszewski
+
+City: Krakov
+Country: Poland
+Profile URL: https://zxart.ee/eng/authors/t/tomarkus/
+

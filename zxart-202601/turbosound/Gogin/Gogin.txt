@@ -1,0 +1,7 @@
+Nickname: Gogin
+Name: Sergei Smirnov
+
+City: St.Petersburg
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/g/gogin/
+

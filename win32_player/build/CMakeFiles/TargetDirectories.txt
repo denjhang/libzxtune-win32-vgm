@@ -1,0 +1,6 @@
+/d/working/vscode-projects/modizer-libs/libzxtune/win32_player/build/CMakeFiles/zxtune_player.dir
+/d/working/vscode-projects/modizer-libs/libzxtune/win32_player/build/CMakeFiles/zxtune_realtime.dir
+/d/working/vscode-projects/modizer-libs/libzxtune/win32_player/build/CMakeFiles/zxtune_realtime_v2.dir
+/d/working/vscode-projects/modizer-libs/libzxtune/win32_player/build/CMakeFiles/test_vgm_simple.dir
+/d/working/vscode-projects/modizer-libs/libzxtune/win32_player/build/CMakeFiles/edit_cache.dir
+/d/working/vscode-projects/modizer-libs/libzxtune/win32_player/build/CMakeFiles/rebuild_cache.dir

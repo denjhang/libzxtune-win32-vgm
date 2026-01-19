@@ -1,0 +1,7 @@
+Nickname: Panda
+Name: Andrey Gorin
+
+City: Cherkasy
+Country: Ukraine
+Profile URL: https://zxart.ee/eng/authors/p/panda/
+

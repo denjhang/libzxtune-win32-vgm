@@ -1,0 +1,7 @@
+Nickname: Joe
+Name: Ruslan Yermolin
+
+City: Velikiy Novgorod
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/j/joe/
+

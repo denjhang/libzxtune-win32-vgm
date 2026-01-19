@@ -1,0 +1,7 @@
+Nickname: Voxel
+Name: Andrey Konov
+
+City: Tihvin
+Country: Russia
+Profile URL: https://zxart.ee/eng/authors/v/voxel/
+
